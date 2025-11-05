@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculadora</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body id="fundoum">
+    <section class="fundo">
+        <h1>
+            ⫗0Henzo0⫗
+        </h1>
+
+        <div class="calculadora">
+            <h2>calculadora</h2>
+            <p id="resultado"></p>
+            <table>
+
+                <tr>
+                    <td id="c"><button onclick="clean()">c</button></td>
+                    <td id="apagar"><button  onclick="back()">←</button></td>
+                    <td id="dividir"><button onclick="insert('/')">÷</button></td>
+                    <td id="x"><button  onclick="insert('*')">X</button></td>
+                </tr>
+
+                <tr>
+                    <td id="num7"><button onclick="insert(7)">7</button></td>
+                    <td id="num8"><button  onclick="insert(8)">8</button></td>
+                    <td id="num9"><button  onclick="insert(9)">9</button></td>
+                    <td id="menos"><button onclick="insert(' -')">-</button></td>
+                </tr>
+
+                <tr>
+                    <td id="num4"><button  onclick="insert(4)">4</button></td>
+                    <td id="num5"><button  onclick="insert(5)">5</button></td>
+                    <td id="num6"><button  onclick="insert(6)">6</button></td>
+                    <td id="mais"><button  onclick="insert('+')">+</button></td>
+                </tr>
+
+
+                <tr>
+                    <td id="num1"><button  onclick="insert(1)">1</button></td>
+                    <td id="num2"><button  onclick="insert(2)">2</button></td>
+                    <td id="num3"><button onclick="insert(3)">3</button></td>
+                    <td rowspan="2 " ><button style="height: 106px;"  id="igual"  onclick="calcular()" >=</button></td>
+                </tr>
+
+                <tr>
+                    <td colspan="2" id="zero"><button style="width: 106px;"  onclick="insert()">0</button>
+                    </td>
+                    <td id="ponto"  onclick="insert()"><button>.</button></td>
+                </tr>
+            </table>
+        </div>
+    </section>
+</body>
+</html>
